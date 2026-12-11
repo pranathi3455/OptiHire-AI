@@ -52,3 +52,8 @@ backend/backend_additions_new/INSTRUCTIONS_*.txt
 # Unused root-level files (actual application files are in subdirectories)
 /app.py
 /package-lock.json
+
+# Backup files
+*.backup
+*.pre-recruitment-backup
+*.pre-match-score-backup
